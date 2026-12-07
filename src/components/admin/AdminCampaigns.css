@@ -1,0 +1,183 @@
+/* =====================================================
+   ADMINCAMPAIGNS styles
+===================================================== */
+
+.ad-imgpick {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.ad .ad-imgpick button {
+  width: 70px;
+  height: 58px;
+  padding: 4px;
+  overflow: hidden;
+  background: #eef5fc;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  box-shadow: none;
+}
+.ad .ad-imgpick button.is-active {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px #1f6fae26;
+}
+.ad .ad-imgpick img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.ad .ad-imgpick--photo button {
+  padding: 0;
+}
+.ad .ad-imgpick--photo img {
+  object-fit: cover;
+}
+.ad-campgrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 18px;
+}
+.ad-campcard {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  transition:
+    box-shadow 0.2s ease,
+    translate 0.2s ease;
+}
+.ad-campcard:hover {
+  translate: 0 -3px;
+  box-shadow: 0 16px 36px #0f1d3d1a;
+}
+.ad-campcard__img {
+  position: relative;
+  height: 150px;
+  background: linear-gradient(160deg, #eaf5fe, #d6eafb);
+}
+.ad-campcard__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+  padding: 12px 12px 0;
+}
+.ad .ad-star {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  color: #9aa6bb;
+  background: #fff;
+  border: 0;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px #0f1d3d1f;
+}
+.ad .ad-star.is-on {
+  color: #d4a017;
+}
+.ad .ad-star.is-on svg {
+  fill: #f2c94c;
+}
+.ad-campcard__body {
+  display: grid;
+  flex: 1;
+  align-content: start;
+  gap: 8px;
+  padding: 16px 18px;
+}
+.ad-campcard__cat {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+.ad-campcard h3 {
+  font-size: 16px;
+  font-weight: 750;
+}
+.ad-campcard__money {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+.ad-campcard__money strong {
+  font-size: 18px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+.ad-campcard__money span {
+  flex: 1;
+  color: var(--muted);
+  font-size: 12.5px;
+}
+.ad-campcard__money b {
+  color: var(--blue);
+  font-size: 13.5px;
+}
+.ad-campcard__money b.is-done {
+  color: var(--green);
+}
+.ad-campcard__meta {
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 12.5px;
+}
+.ad-campcard__meta .is-urgent {
+  color: var(--amber);
+  font-weight: 700;
+}
+.ad-campcard__foot {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 18px;
+  border-top: 1px solid var(--line);
+}
+.ad-campcard__foot .ad-iconbtn {
+  margin-left: auto;
+}
+/* Upload from gallery */
+.ad .ad-imgpick__upload {
+  width: 70px;
+  height: 58px;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  border: 2px dashed #9cc3e6;
+  border-radius: 10px;
+  background: #f5faff;
+  color: var(--blue);
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.ad .ad-imgpick__upload:hover { background: #e8f3ff; border-color: var(--blue); }
+.ad .ad-imgpick__upload.is-busy { opacity: 0.6; cursor: progress; }
+
+/* clearer "Choose from gallery" button */
+.ad .ad-imgpick__upload { width: auto; min-width: 150px; flex-direction: row; gap: 8px; padding: 0 14px; font-size: 13px; }
+.ad .ad-imgpick--photo .ad-imgpick__upload { height: 58px; }
+.ad-imgpick__err { flex-basis: 100%; margin: 2px 0 0; padding: 8px 12px; border-radius: 10px; background: #fef3f2; border: 1px solid #fecdca; color: #b42318; font-size: 13px; font-weight: 650; }
+.ad .ad-campcard__img .ad-campcard__photo { position: absolute; left: 12px; bottom: 10px; width: 64px; height: 44px; object-fit: cover; border: 2px solid #fff; border-radius: 8px; box-shadow: 0 4px 12px #0f1d3d40; }
+
+/* ===== One campaign photo ===== */
+.ad-photo { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+.ad-photo__preview { width: 260px; height: 170px; display: grid; place-items: center; border-radius: 14px; border: 1px solid var(--line); background: #f2f7fc; overflow: hidden; }
+.ad-photo__preview img { width: 100%; height: 100%; object-fit: contain; }
+.ad-photo__preview--empty { border-style: dashed; color: var(--muted); font-size: 13px; font-weight: 650; }
+.ad-photo__actions { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.ad .ad-photo__actions .ad-imgpick__upload { height: 48px; min-width: 200px; }
+.ad-photo__samples { margin-top: 12px; }
+.ad-photo__samples summary { cursor: pointer; color: var(--blue); font-size: 13px; font-weight: 700; margin-bottom: 8px; }
+.ad .ad-campcard__img img.is-photo { object-fit: cover; padding: 0; object-position: center; }
+@media (max-width: 600px) { .ad-photo__preview { width: 100%; } }

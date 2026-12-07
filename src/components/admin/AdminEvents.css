@@ -1,0 +1,130 @@
+/* =====================================================
+   ADMINEVENTS styles
+===================================================== */
+
+.ad-eventgrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+  gap: 18px;
+}
+.ad-eventcard {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 18px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+.ad-eventcard__date {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  width: 66px;
+  height: 76px;
+  color: #fff;
+  background: linear-gradient(160deg, var(--blue), var(--navy));
+  border-radius: 14px;
+}
+.ad-eventcard__date b {
+  font-size: 26px;
+  line-height: 1;
+}
+.ad-eventcard__date span {
+  font-size: 12px;
+  font-weight: 750;
+  text-transform: uppercase;
+}
+.ad-eventcard__date small {
+  font-size: 10.5px;
+  opacity: 0.75;
+}
+.ad-eventcard__body {
+  display: grid;
+  flex: 1;
+  gap: 6px;
+  min-width: 0;
+}
+.ad-eventcard__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+.ad-eventcard__top h3 {
+  font-size: 15.5px;
+  font-weight: 750;
+}
+.ad-eventcard__body p {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.ad-eventcard__vol {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 4px;
+  font-size: 13px;
+}
+.ad-eventcard__vol span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--ink-2);
+  font-weight: 600;
+}
+.ad-eventcard__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.ad-eventcard__actions .ad-btn--sm { margin-right: auto; }
+@media (max-width: 900px) {
+  .ad-eventgrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.section {
+  padding: 95px 0;
+}
+
+/* ===== Events manager additions ===== */
+.ad-eventcard.is-hidden { opacity: 0.72; border-style: dashed; }
+.ad-eventcard__img { width: calc(100% + 36px); height: 140px; margin: -18px -18px 0; object-fit: cover; }
+.ad-eventcard__main { display: flex; gap: 16px; }
+.ad-eventcard__badges { display: inline-flex; gap: 6px; flex-shrink: 0; }
+.ad-eventcard__body p.ad-eventcard__type { color: var(--blue); font-size: 12px; font-weight: 750; text-transform: uppercase; letter-spacing: 0.4px; }
+.ad-evtools { display: flex; gap: 10px; flex-wrap: wrap; margin-left: auto; }
+.ad-evtools select { min-height: 38px; }
+.ad-evpic { display: flex; gap: 16px; align-items: flex-start; }
+.ad-evpic__preview { width: 180px; height: 120px; flex-shrink: 0; object-fit: cover; border-radius: 12px; border: 1px solid var(--line); }
+.ad-evpic__right { display: grid; gap: 8px; min-width: 0; }
+.ad .ad-gallerybtn { justify-self: start; cursor: pointer; border: 2px dashed #9cc3e6; color: var(--blue); background: #f5faff; }
+.ad .ad-gallerybtn:hover { border-color: var(--blue); background: #e8f3ff; }
+.ad .ad-gallerybtn.is-busy { opacity: 0.6; cursor: progress; }
+.ad-evadd { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 14px 0 18px; padding: 14px; border: 1px solid var(--line); border-radius: 12px; background: #f8fbff; }
+.ad-evadd strong { grid-column: 1 / -1; font-size: 14px; }
+.ad-evadd input { min-height: 40px; padding: 0 12px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); font: inherit; font-size: 14px; }
+.ad-evadd input[type="email"], .ad-evadd .ad-err { grid-column: 1 / -1; }
+.ad-evadd button { justify-self: start; }
+.ad-evpeople { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.ad-evpeople li { display: flex; align-items: center; gap: 8px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.ad-evpeople li > div { display: grid; flex: 1; min-width: 0; }
+.ad-evpeople small { color: var(--muted); font-size: 12px; overflow-wrap: anywhere; }
+.ad-evpeople__att { display: inline-flex; align-items: center; gap: 5px; font-size: 12.5px; font-weight: 650; color: var(--ink-2); white-space: nowrap; }
+@media (max-width: 600px) {
+  .ad-evpic { flex-direction: column; }
+  .ad-evpic__preview { width: 100%; height: 150px; }
+  .ad-evadd { grid-template-columns: 1fr; }
+  .ad-evtools { margin-left: 0; width: 100%; }
+}
+.ad-evpic__preview--empty { display: grid; place-items: center; border-style: dashed; color: var(--muted); font-size: 13px; font-weight: 650; background: #f2f7fc; }
+.ad-evpic__preview { object-fit: contain; background: #f2f7fc; }

@@ -1,0 +1,43 @@
+/* =====================================================
+   DONORS styles
+===================================================== */
+
+.ad-causedots {
+  display: inline-flex;
+  gap: 4px;
+}
+.ad-causedots i {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+}
+.ad-crown {
+  margin-left: 6px;
+  color: #d4a017;
+  vertical-align: -1px;
+}
+.ad-history {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ad-history li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid #eef2f7;
+}
+.ad-history li > div {
+  display: grid;
+  flex: 1;
+  line-height: 1.35;
+}
+.ad-history small {
+  color: var(--muted);
+  font-size: 12px;
+}
+.ad-history b {
+  font-variant-numeric: tabular-nums;
+}

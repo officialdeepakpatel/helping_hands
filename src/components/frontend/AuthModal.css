@@ -1,0 +1,307 @@
+/* =====================================================
+   AUTHMODAL styles
+===================================================== */
+
+.auth-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: #040e2a9e;
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+}
+.auth-modal {
+  position: relative;
+  width: min(100%, 460px);
+  max-height: calc(100vh - 48px);
+  overflow-y: auto;
+  background: #fff;
+  border: 1px solid rgba(12, 47, 102, 0.08);
+  border-radius: 26px;
+  box-shadow: 0 30px 70px #0412343d;
+  padding: 28px 26px 24px;
+}
+.auth-close {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  width: 38px;
+  height: 38px;
+  border: none;
+  border-radius: 50%;
+  background: #eef6ff;
+  color: #153b73;
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+}
+.auth-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+.auth-brand img {
+  width: 54px;
+  height: 54px;
+  object-fit: contain;
+}
+.auth-brand strong {
+  display: block;
+  color: #0d224d;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+.auth-brand strong span {
+  color: #1a9be6;
+}
+.auth-brand small {
+  display: block;
+  color: #70809b;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.auth-heading {
+  margin-bottom: 18px;
+}
+.auth-heading h2 {
+  margin: 0;
+  color: #0d214e;
+  font-size: clamp(28px, 3vw, 36px);
+  line-height: 1.1;
+}
+.auth-heading p {
+  margin: 8px 0 0;
+  color: #60708b;
+  font-size: 15px;
+  line-height: 1.6;
+}
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.auth-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.auth-field label {
+  color: #263b61;
+  font-size: 13px;
+  font-weight: 700;
+}
+.auth-input-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 0 14px 0 12px;
+  border: 1px solid #dfe9f5;
+  border-radius: 12px;
+  background: #f7fbff;
+  height: 52px;
+}
+.auth-input-box input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  font-size: 15px;
+  color: #11234a;
+  outline: none;
+}
+.auth-input-box span {
+  font-size: 18px;
+  color: #1c9edc;
+}
+.auth-otp-input {
+  width: 100%;
+  height: 52px;
+  padding: 0 14px;
+  border: 1px solid #dfe9f5;
+  border-radius: 12px;
+  font-size: 18px;
+  letter-spacing: 0.3em;
+  color: #11234a;
+  background: #f7fbff;
+  outline: none;
+}
+.auth-primary-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  height: 52px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #1aa2e8, #164d8a);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 12px 25px #0f62a733;
+}
+.auth-primary-btn b {
+  font-size: 24px;
+  line-height: 1;
+}
+.auth-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 18px 0;
+}
+.auth-divider span {
+  flex: 1;
+  height: 1px;
+  background: #e4edf7;
+}
+.auth-divider small {
+  color: #7a89a1;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+.auth-google-btn {
+  width: 100%;
+  height: 50px;
+  border: 1px solid #dfe8f5;
+  border-radius: 12px;
+  background: #fff;
+  color: #11234a;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.auth-google-btn strong {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #e9f5ff, #dfeeff);
+  color: #0c77bf;
+}
+.auth-terms,
+.auth-security,
+.auth-switch,
+.auth-resend,
+.auth-back-btn {
+  font-size: 13px;
+}
+.auth-terms {
+  margin: 16px 0 0;
+  color: #6d7c94;
+  line-height: 1.6;
+  text-align: center;
+}
+.auth-switch {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 18px;
+  color: #51617a;
+}
+.auth-switch button,
+.auth-resend button,
+.auth-back-btn {
+  border: none;
+  background: transparent;
+  color: #1b9fe5;
+  font-weight: 800;
+  cursor: pointer;
+}
+.auth-security {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 18px;
+  color: #4a5872;
+}
+.auth-resend {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 18px 0 12px;
+  color: #59708d;
+}
+.auth-back-btn {
+  display: block;
+  width: 100%;
+  margin-top: 12px;
+  padding-top: 6px;
+  text-align: center;
+}
+.auth-line {
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(90deg, transparent, #dfeaf5, transparent);
+  margin-top: 20px;
+}
+.auth-otp-icon {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  margin: 10px auto 18px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #e9f7ff, #dfeeff);
+  font-size: 30px;
+}
+.auth-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #f3f9ff;
+  color: #4d6282;
+  font-size: 13px;
+  line-height: 1.5;
+}
+:is(.auth-primary-btn, .auth-google-btn) {
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px;
+  min-height: 48px;
+  padding: 12px 24px !important;
+  border: 2px solid transparent !important;
+  border-radius: 10px !important;
+  font-size: 15px !important;
+  font-weight: 750 !important;
+  line-height: 1.4 !important;
+  letter-spacing: 0 !important;
+  text-decoration: none !important;
+  cursor: pointer;
+}
+.auth-primary-btn {
+  color: #fff !important;
+  background: linear-gradient(135deg, #168bd0, #1769ad) !important;
+  box-shadow: 0 8px 22px #168bd033 !important;
+}
+:is(.auth-primary-btn):not(:disabled):not(.ad *):hover {
+  color: #fff !important;
+  background: #07134f !important;
+  box-shadow: 0 12px 25px #07134f2e !important;
+}
+.auth-google-btn {
+  color: #07134f !important;
+  background: #fff !important;
+  border-color: #c9dcf0 !important;
+  box-shadow: 0 6px 16px #07134f0f !important;
+}
+:is(.auth-google-btn):not(:disabled):not(.ad *):hover {
+  color: #07134f !important;
+  background: #f3f8fd !important;
+  border-color: #07134f !important;
+}

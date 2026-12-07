@@ -1,0 +1,268 @@
+/* =====================================================
+   GLOBAL STYLES (fonts, colours, body, shared bits)
+===================================================== */
+
+/* Fonts (Inter, Great Vibes, Cormorant Garamond) are loaded in index.html */
+
+
+/* ---------- Colours ---------- */
+:root {
+  --navy: #07134f;
+  --blue: #168bd0;
+  --dark-blue: #17477d;
+  --text: #566174;
+  --light: #f6faff;
+  --border: #e3ebf3;
+  --white: #ffffff;
+  --green: #18b768;
+  --shadow: 0 18px 45px rgba(15, 39, 75, 0.09);
+}
+
+/* ---------- Basic reset ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: Inter, Arial, sans-serif;
+  color: var(--text);
+  line-height: 1.7;
+  background: #fff;
+}
+
+/* ---------- Logo (used in Header and Footer) ---------- */
+.logo-image {
+  width: 78px;
+  height: 78px;
+  object-fit: contain;
+  border-radius: 50%;
+  filter: drop-shadow(0 8px 14px rgba(18, 101, 179, 0.12));
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+a:hover {
+  text-decoration: none;
+}
+img {
+  width: 100%;
+  display: block;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+:where(
+  button,
+  [class*="-btn"],
+  [class*="-button"]:not([class*="-buttons"]),
+  [class*="-buttons"] > a,
+  input[type="submit"]
+) {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  transition:
+    transform 0.16s ease,
+    background-color 0.16s ease,
+    border-color 0.16s ease,
+    box-shadow 0.16s ease,
+    color 0.16s ease;
+}
+:where(
+  button,
+  [class*="-btn"],
+  [class*="-button"]:not([class*="-buttons"]),
+  [class*="-buttons"] > a,
+  input[type="submit"]
+):after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: -1;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #64ebffb8;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, -50%) scale(0);
+}
+:where(
+    button,
+    [class*="-btn"],
+    [class*="-button"]:not([class*="-buttons"]),
+    [class*="-buttons"] > a,
+    input[type="submit"]
+  ):not(.ad *):active {
+  z-index: 1;
+  border-color: #66eaff !important;
+  background: #22c9f2 !important;
+  color: #062653 !important;
+  box-shadow:
+    0 0 0 3px #5be5ff47,
+    0 8px 24px #13beef61 !important;
+  transform: translateY(2px) scale(0.97) !important;
+  animation: buttonPress 0.18s ease-out;
+}
+:where(
+    button,
+    [class*="-btn"],
+    [class*="-button"]:not([class*="-buttons"]),
+    [class*="-buttons"] > a,
+    input[type="submit"]
+  ):not(.ad *):active:after {
+  z-index: 0;
+  animation: buttonRipple 0.48s ease-out;
+}
+:where(
+    button,
+    [class*="-btn"],
+    [class*="-button"]:not([class*="-buttons"]),
+    [class*="-buttons"] > a,
+    input[type="submit"]
+  ):not(.ad *):focus:after {
+  z-index: 0;
+  animation: buttonRipple 0.58s ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  :where(
+    button,
+    [class*="-btn"],
+    [class*="-button"]:not([class*="-buttons"]),
+    [class*="-buttons"] > a,
+    input[type="submit"]
+  ) {
+    animation: none !important;
+    transition: none !important;
+  }
+  :where(
+    button,
+    [class*="-btn"],
+    [class*="-button"]:not([class*="-buttons"]),
+    [class*="-buttons"] > a,
+    input[type="submit"]
+  ):after {
+    display: none;
+  }
+}
+.container {
+  width: min(1200px, calc(100% - 40px));
+  margin: auto;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+.logo-text strong {
+  display: block;
+  color: var(--navy);
+  font-size: clamp(2.2rem, 2.4vw, 3.2rem);
+  line-height: 0.94;
+  letter-spacing: -0.06em;
+  font-weight: 800;
+}
+.logo-text strong span {
+  color: var(--blue);
+}
+.logo-text small {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #7d8899;
+  margin-top: 3px;
+}
+h2 {
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.15;
+  margin-bottom: 14px;
+}
+h2 span {
+  color: var(--blue);
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+:where(
+  button,
+  [class*="-btn"],
+  [class*="-button"]:not([class*="-buttons"]),
+  [class*="-buttons"] > a,
+  input[type="submit"]
+) {
+  transition:
+    translate 0.22s ease,
+    transform 0.16s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.22s ease,
+    color 0.2s ease,
+    filter 0.2s ease;
+}
+:where(
+    button,
+    [class*="-btn"],
+    [class*="-button"]:not([class*="-buttons"]),
+    [class*="-buttons"] > a,
+    input[type="submit"]
+  ):not(:disabled):not(.ad *):hover {
+  translate: 0 -3px;
+  filter: brightness(1.06);
+  box-shadow: 0 10px 22px #07134f29;
+}
+@media (prefers-reduced-motion: reduce) {
+  :where(
+    button,
+    [class*="-btn"],
+    [class*="-button"],
+    [class*="-buttons"] > a
+  ):hover {
+    translate: none;
+  }
+}
+@keyframes buttonPress {
+  50% {
+    filter: brightness(1.18) saturate(1.25);
+  }
+}
+@keyframes buttonRipple {
+  0% {
+    opacity: 0.65;
+    transform: translate(-50%, -50%) scale(0);
+  }
+  to {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(12);
+  }
+}
+
+/* ===== Readability safety net =====
+   Keeps text dark-on-light even when the browser / phone is in dark mode
+   (dark-mode browsers can otherwise paint form fields with white text). */
+:root { color-scheme: light; }
+input, select, textarea { color: #0f1f45; background-color: #fff; }
+input::placeholder, textarea::placeholder { color: #8a97ab; opacity: 1; }
+select option { color: #0f1f45; background: #fff; }
+input:-webkit-autofill, textarea:-webkit-autofill, select:-webkit-autofill {
+  -webkit-text-fill-color: #0f1f45;
+  -webkit-box-shadow: 0 0 0 1000px #fff inset;
+}
+.detail-number, .help-number, .vp-step__number { color: #8fb3d6 !important; opacity: 1; }

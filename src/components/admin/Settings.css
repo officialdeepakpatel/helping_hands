@@ -1,0 +1,127 @@
+/* =====================================================
+   SETTINGS styles
+===================================================== */
+
+.ad-note--warn {
+  color: #7a4a00;
+  background: var(--amber-bg);
+}
+.ad-formfoot {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+.ad-togglelist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+.ad-togglelist--stack {
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 10px;
+}
+.ad-settings {
+  display: grid;
+  grid-template-columns: 230px minmax(0, 1fr);
+  align-items: start;
+  gap: 22px;
+}
+.ad-settings__nav {
+  position: sticky;
+  top: 90px;
+  display: grid;
+  gap: 2px;
+  padding: 8px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.ad .ad-settings__nav button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  color: var(--ink-2);
+  font-size: 13.5px;
+  font-weight: 600;
+  text-align: left;
+  background: none;
+  border: 0;
+  border-radius: 9px;
+  box-shadow: none;
+}
+.ad .ad-settings__nav button svg {
+  color: #7c889f;
+}
+.ad .ad-settings__nav button:hover {
+  background: #f3f6fb;
+}
+.ad .ad-settings__nav button.is-active {
+  color: var(--navy);
+  background: var(--sky);
+}
+.ad .ad-settings__nav button.is-active svg {
+  color: var(--blue);
+}
+.ad-settings__body {
+  display: grid;
+  gap: 18px;
+}
+.ad-dangerlist {
+  display: grid;
+}
+.ad-dangerlist > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 0;
+}
+.ad-dangerlist > div + div {
+  border-top: 1px solid var(--line);
+}
+.ad-dangerlist strong {
+  font-size: 14px;
+}
+@media (max-width: 900px) {
+  .ad-settings {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ad-settings__nav {
+    position: static;
+    display: flex;
+    overflow-x: auto;
+  }
+  .ad .ad-settings__nav button {
+    flex-shrink: 0;
+  }
+}
+@media (max-width: 600px) {
+  .ad-dangerlist > div {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+.amounts {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.amounts button {
+  padding: 9px;
+  border: 1px solid #d6e0eb;
+  border-radius: 7px;
+  background: #fff;
+  color: var(--navy);
+  cursor: pointer;
+  font-weight: 700;
+}
+.amounts .selected {
+  color: #fff;
+  background: var(--blue);
+  border-color: var(--blue);
+}

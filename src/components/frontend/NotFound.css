@@ -1,0 +1,38 @@
+/* =====================================================
+   NOTFOUND styles
+===================================================== */
+
+.not-found-image {
+  display: block;
+  object-fit: cover;
+}
+.not-found-image {
+  width: min(100%, 360px);
+  max-height: 240px;
+  margin: 0 auto 24px;
+}
+.not-found a {
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px;
+  min-height: 48px;
+  padding: 12px 24px !important;
+  border: 2px solid transparent !important;
+  border-radius: 10px !important;
+  font-size: 15px !important;
+  font-weight: 750 !important;
+  line-height: 1.4 !important;
+  letter-spacing: 0 !important;
+  text-decoration: none !important;
+  cursor: pointer;
+}
+.not-found a {
+  color: #fff !important;
+  background: linear-gradient(135deg, #168bd0, #1769ad) !important;
+  box-shadow: 0 8px 22px #168bd033 !important;
+}
+:is(.not-found a):not(:disabled):not(.ad *):hover {
+  color: #fff !important;
+  background: #07134f !important;
+  box-shadow: 0 12px 25px #07134f2e !important;
+}

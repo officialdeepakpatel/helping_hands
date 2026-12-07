@@ -1,0 +1,36 @@
+/* =====================================================
+   ADMINVOLUNTEERS styles
+===================================================== */
+
+.ad-rowactions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.ad-quote {
+  padding: 14px 16px;
+  background: #f6f8fc;
+  border-left: 3px solid var(--blue-2);
+  border-radius: 0 10px 10px 0;
+}
+.ad-quote small {
+  color: var(--muted);
+  font-size: 12px;
+}
+.ad-quote p {
+  margin-top: 4px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.ad-contactbtns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.ad-assign__row {
+  display: flex;
+  gap: 8px;
+}
+.ad-assign__row select {
+  flex: 1;
+}
